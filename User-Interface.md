@@ -1,0 +1,1 @@
+The user interface for this game is a physical board with a grid of holes to place their ships in, additionally they have another board in between that they can place their fired shots in to keep track of where they have tried firing. Sound effects are played after inputting turns depending on the result of the shot.
