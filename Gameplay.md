@@ -1,0 +1,1 @@
+Players begin the game by placing their ships wherever they’d like on their side of the game board, hidden from the opposing player. They then take turns taking shots at grid points, resulting in either hits or misses. Once a ship has been hit in all of its grid points, that ship is sunk and once all of a players ships have sunk they lose. 
